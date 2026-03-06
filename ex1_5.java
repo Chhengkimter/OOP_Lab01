@@ -29,6 +29,9 @@ public class ex1_5 {
         System.out.println();
 
         System.out.println("E");
-        
+        String text7 = "Students";
+        String text8 = "Teacher";
+        System.out.println("Text4 contains text7: " + text4.contains(text7));
+        System.out.println("Text4 contains text8: " + text4.contains(text8));
     }
 }
